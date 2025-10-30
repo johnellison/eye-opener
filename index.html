@@ -1,0 +1,1104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Protecting Local Business: The Real Economic Threat to Custer County</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+            line-height: 1.6;
+            color: #2c3e50;
+            background: #f8f9fa;
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 0 30px;
+        }
+
+        /* ============================================
+           HEADER / HERO
+           ============================================ */
+        .hero {
+            background: linear-gradient(135deg, #1a252f 0%, #2c3e50 50%, #34495e 100%);
+            color: white;
+            padding: 80px 30px 70px;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: radial-gradient(circle at 30% 50%, rgba(52, 152, 219, 0.1) 0%, transparent 50%);
+            pointer-events: none;
+        }
+
+        .hero .container {
+            position: relative;
+            z-index: 1;
+        }
+
+        .hero h1 {
+            font-size: 3em;
+            margin-bottom: 20px;
+            line-height: 1.2;
+            font-weight: 700;
+            letter-spacing: -0.5px;
+        }
+
+        .hero .subtitle {
+            font-size: 1.4em;
+            margin-bottom: 15px;
+            opacity: 0.95;
+            font-weight: 400;
+            max-width: 800px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .hero .context {
+            font-size: 1em;
+            opacity: 0.85;
+            font-style: italic;
+            margin-top: 10px;
+        }
+
+        /* ============================================
+           KEY INSIGHT BOX
+           ============================================ */
+        .key-insight {
+            background: white;
+            border-left: 6px solid #e74c3c;
+            padding: 35px 40px;
+            margin: -50px auto 70px;
+            max-width: 900px;
+            border-radius: 8px;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.15);
+            position: relative;
+            z-index: 10;
+        }
+
+        .key-insight-label {
+            font-size: 0.7em;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+            color: #e74c3c;
+            margin-bottom: 12px;
+        }
+
+        .key-insight h2 {
+            font-size: 1.6em;
+            color: #2c3e50;
+            margin-bottom: 15px;
+            line-height: 1.3;
+        }
+
+        .key-insight p {
+            font-size: 1.1em;
+            color: #555;
+            line-height: 1.7;
+        }
+
+        .key-insight .stat-highlight {
+            display: inline-block;
+            background: #fff3f0;
+            padding: 3px 10px;
+            border-radius: 4px;
+            color: #e74c3c;
+            font-weight: 700;
+            font-size: 1.2em;
+        }
+
+        /* ============================================
+           CORE ARGUMENT SECTION
+           ============================================ */
+        .core-argument {
+            padding: 70px 30px;
+            background: white;
+        }
+
+        .section-header {
+            text-align: center;
+            margin-bottom: 50px;
+        }
+
+        .section-header h2 {
+            font-size: 2.5em;
+            color: #2c3e50;
+            margin-bottom: 12px;
+            font-weight: 700;
+        }
+
+        .section-header p {
+            font-size: 1.15em;
+            color: #7f8c8d;
+            max-width: 700px;
+            margin: 0 auto;
+        }
+
+        .problem-statement {
+            background: linear-gradient(to right, #f8f9fa 0%, white 100%);
+            border-left: 6px solid #e74c3c;
+            padding: 35px 40px;
+            margin-bottom: 30px;
+            border-radius: 8px;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .problem-statement:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 30px rgba(0,0,0,0.12);
+        }
+
+        .problem-statement h3 {
+            color: #e74c3c;
+            margin-bottom: 18px;
+            font-size: 1.7em;
+            font-weight: 700;
+        }
+
+        .problem-statement p {
+            color: #555;
+            line-height: 1.8;
+            margin-bottom: 12px;
+            font-size: 1.05em;
+        }
+
+        .number-highlight {
+            display: inline-block;
+            font-size: 1.6em;
+            font-weight: 800;
+            color: #e74c3c;
+            background: #fff3f0;
+            padding: 4px 14px;
+            border-radius: 6px;
+            margin: 0 3px;
+        }
+
+        .paradox-list {
+            list-style: none;
+            margin: 18px 0;
+            background: white;
+            padding: 20px 25px;
+            border-radius: 6px;
+        }
+
+        .paradox-list li {
+            padding: 8px 0 8px 30px;
+            position: relative;
+            color: #555;
+            font-size: 1.05em;
+            line-height: 1.6;
+        }
+
+        .paradox-list li:before {
+            content: "▸";
+            position: absolute;
+            left: 5px;
+            color: #e74c3c;
+            font-weight: 700;
+            font-size: 1.3em;
+        }
+
+        /* ============================================
+           COMPARISON CARDS
+           ============================================ */
+        .comparison-section {
+            padding: 70px 30px;
+            background: linear-gradient(to bottom, #f8f9fa 0%, white 100%);
+        }
+
+        .comparison-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 30px;
+            margin-bottom: 40px;
+        }
+
+        .comparison-card {
+            background: white;
+            border-radius: 12px;
+            padding: 35px 30px;
+            text-align: center;
+            box-shadow: 0 6px 24px rgba(0,0,0,0.1);
+            transition: transform 0.3s, box-shadow 0.3s;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .comparison-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 12px 36px rgba(0,0,0,0.15);
+        }
+
+        .comparison-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 6px;
+        }
+
+        .comparison-card.federal::before {
+            background: linear-gradient(90deg, #e74c3c 0%, #c0392b 100%);
+        }
+
+        .comparison-card.local::before {
+            background: linear-gradient(90deg, #3498db 0%, #2980b9 100%);
+        }
+
+        .comparison-card.gap::before {
+            background: linear-gradient(90deg, #f39c12 0%, #d68910 100%);
+        }
+
+        .comparison-card h3 {
+            font-size: 1.4em;
+            margin-bottom: 18px;
+            color: #2c3e50;
+            font-weight: 700;
+        }
+
+        .comparison-card .big-number {
+            font-size: 3.5em;
+            font-weight: 800;
+            color: #e74c3c;
+            margin: 25px 0;
+            line-height: 1;
+            text-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+
+        .comparison-card.local .big-number {
+            color: #3498db;
+        }
+
+        .comparison-card.gap .big-number {
+            color: #f39c12;
+        }
+
+        .comparison-card .description {
+            font-size: 1.02em;
+            color: #666;
+            line-height: 1.6;
+            margin-top: 15px;
+        }
+
+        .comparison-note {
+            font-size: 0.88em;
+            color: #95a5a6;
+            margin-top: 20px;
+            padding-top: 18px;
+            border-top: 2px solid #ecf0f1;
+            font-style: italic;
+            line-height: 1.5;
+        }
+
+        /* ============================================
+           DATA VISUALIZATION (IMPROVED)
+           ============================================ */
+        .data-viz-section {
+            padding: 70px 30px;
+            background: white;
+        }
+
+        .data-viz {
+            background: linear-gradient(135deg, #f8f9fa 0%, white 100%);
+            padding: 45px;
+            border-radius: 12px;
+            box-shadow: 0 6px 24px rgba(0,0,0,0.1);
+        }
+
+        .data-viz h3 {
+            color: #2c3e50;
+            margin-bottom: 35px;
+            font-size: 1.9em;
+            text-align: center;
+            font-weight: 700;
+        }
+
+        .bar-chart {
+            display: flex;
+            align-items: flex-end;
+            gap: 50px;
+            margin: 40px 0;
+            min-height: 400px;
+            justify-content: center;
+        }
+
+        .bar {
+            flex: 1;
+            max-width: 280px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .bar-value {
+            font-size: 1.7em;
+            font-weight: 800;
+            color: white;
+            padding: 30px 20px;
+            border-radius: 8px 8px 0 0;
+            text-align: center;
+            width: 100%;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.2);
+            transition: transform 0.3s;
+        }
+
+        .bar-value:hover {
+            transform: scale(1.02);
+        }
+
+        .bar-value.federal {
+            background: linear-gradient(to bottom, #e74c3c 0%, #c0392b 100%);
+            height: 420px;
+        }
+
+        .bar-value.local {
+            background: linear-gradient(to bottom, #3498db 0%, #2980b9 100%);
+            height: 260px;
+        }
+
+        .bar-value .amount {
+            font-size: 2em;
+            margin-bottom: 10px;
+            font-weight: 900;
+        }
+
+        .bar-value .label {
+            font-size: 0.5em;
+            opacity: 0.95;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .bar-label {
+            margin-top: 20px;
+            font-weight: 600;
+            color: #2c3e50;
+            text-align: center;
+            line-height: 1.5;
+            font-size: 1.02em;
+        }
+
+        .bar-sublabel {
+            font-size: 0.85em;
+            color: #7f8c8d;
+            margin-top: 6px;
+        }
+
+        .chart-conclusion {
+            text-align: center;
+            margin-top: 40px;
+            padding: 25px;
+            background: #fff3f0;
+            border-radius: 8px;
+            border-left: 6px solid #e74c3c;
+        }
+
+        .chart-conclusion p {
+            font-size: 1.3em;
+            color: #e74c3c;
+            font-weight: 700;
+        }
+
+        /* ============================================
+           PARADOX SECTION
+           ============================================ */
+        .paradox-section {
+            background: linear-gradient(135deg, #fff9e6 0%, #fff3d9 100%);
+            padding: 70px 30px;
+            border-top: 4px solid #f39c12;
+            border-bottom: 4px solid #f39c12;
+        }
+
+        .paradox-box {
+            background: white;
+            padding: 40px 45px;
+            border-radius: 12px;
+            margin-bottom: 30px;
+            box-shadow: 0 6px 24px rgba(0,0,0,0.1);
+        }
+
+        .paradox-box h3 {
+            color: #f39c12;
+            margin-bottom: 20px;
+            font-size: 1.7em;
+            font-weight: 700;
+        }
+
+        .paradox-box p {
+            color: #555;
+            line-height: 1.8;
+            margin-bottom: 14px;
+            font-size: 1.05em;
+        }
+
+        .paradox-box ol {
+            margin-top: 18px;
+            margin-left: 25px;
+            color: #555;
+        }
+
+        .paradox-box ol li {
+            padding: 6px 0;
+            font-size: 1.05em;
+            line-height: 1.6;
+        }
+
+        /* ============================================
+           BUSINESS SCENARIOS
+           ============================================ */
+        .business-owner-section {
+            background: white;
+            padding: 70px 30px;
+        }
+
+        .scenario-card {
+            background: linear-gradient(to right, #f8f9fa 0%, white 100%);
+            border-radius: 12px;
+            padding: 38px 40px;
+            margin-bottom: 30px;
+            box-shadow: 0 6px 24px rgba(0,0,0,0.1);
+            border-left: 6px solid #95a5a6;
+            transition: transform 0.3s;
+        }
+
+        .scenario-card:hover {
+            transform: translateX(5px);
+        }
+
+        .scenario-card.worst {
+            border-left-color: #e74c3c;
+        }
+
+        .scenario-card.current {
+            border-left-color: #f39c12;
+        }
+
+        .scenario-card.best {
+            border-left-color: #27ae60;
+        }
+
+        .scenario-card h3 {
+            color: #2c3e50;
+            margin-bottom: 22px;
+            font-size: 1.5em;
+            border-bottom: 3px solid #ecf0f1;
+            padding-bottom: 18px;
+            font-weight: 700;
+        }
+
+        .scenario-outcome {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 22px;
+            margin-top: 22px;
+        }
+
+        .outcome-item {
+            background: white;
+            padding: 22px;
+            border-radius: 8px;
+            text-align: center;
+            box-shadow: 0 2px 12px rgba(0,0,0,0.08);
+        }
+
+        .outcome-item .label {
+            font-size: 0.78em;
+            color: #7f8c8d;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 10px;
+            font-weight: 600;
+        }
+
+        .outcome-item .value {
+            font-size: 2.3em;
+            font-weight: 800;
+            color: #2c3e50;
+            line-height: 1;
+            margin: 8px 0;
+        }
+
+        .outcome-item .value.negative {
+            color: #e74c3c;
+        }
+
+        .outcome-item .value.positive {
+            color: #27ae60;
+        }
+
+        .scenario-text {
+            color: #555;
+            line-height: 1.8;
+            margin-top: 25px;
+            font-size: 1.05em;
+            padding: 22px;
+            background: white;
+            border-radius: 6px;
+        }
+
+        /* ============================================
+           CALL TO ACTION
+           ============================================ */
+        .call-to-action {
+            background: linear-gradient(135deg, #1a252f 0%, #2c3e50 50%, #34495e 100%);
+            color: white;
+            padding: 70px 30px;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .call-to-action::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: radial-gradient(circle at 70% 50%, rgba(52, 152, 219, 0.1) 0%, transparent 50%);
+            pointer-events: none;
+        }
+
+        .call-to-action .container {
+            position: relative;
+            z-index: 1;
+        }
+
+        .call-to-action h2 {
+            font-size: 2.5em;
+            margin-bottom: 25px;
+            font-weight: 700;
+        }
+
+        .call-to-action p {
+            font-size: 1.2em;
+            margin-bottom: 18px;
+            opacity: 0.95;
+            line-height: 1.8;
+            max-width: 900px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .call-to-action .highlight {
+            font-size: 1.3em;
+            font-weight: 600;
+            border-top: 3px solid rgba(255,255,255,0.3);
+            padding-top: 30px;
+            margin-top: 30px;
+            max-width: 850px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .takeaway-points {
+            max-width: 850px;
+            margin: 35px auto 0;
+            text-align: left;
+        }
+
+        .takeaway-item {
+            display: flex;
+            align-items: flex-start;
+            margin-bottom: 25px;
+            gap: 18px;
+        }
+
+        .takeaway-item .checkmark {
+            font-size: 1.8em;
+            color: #27ae60;
+            font-weight: 700;
+            flex-shrink: 0;
+            line-height: 1;
+            margin-top: 2px;
+        }
+
+        .takeaway-item p {
+            font-size: 1.2em;
+            line-height: 1.7;
+            margin: 0;
+            opacity: 0.95;
+        }
+
+        .action-buttons {
+            margin-top: 50px;
+            display: flex;
+            gap: 20px;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .action-buttons a {
+            display: inline-block;
+            padding: 16px 38px;
+            border-radius: 6px;
+            font-weight: 700;
+            text-decoration: none;
+            transition: all 0.3s;
+            font-size: 1.05em;
+        }
+
+        .action-buttons .primary {
+            background-color: #e74c3c;
+            color: white;
+            box-shadow: 0 4px 15px rgba(231, 76, 60, 0.4);
+        }
+
+        .action-buttons .primary:hover {
+            background-color: #c0392b;
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(231, 76, 60, 0.5);
+        }
+
+        .action-buttons .secondary {
+            background-color: rgba(255,255,255,0.15);
+            color: white;
+            border: 2px solid white;
+        }
+
+        .action-buttons .secondary:hover {
+            background-color: rgba(255,255,255,0.25);
+            transform: translateY(-2px);
+        }
+
+        /* ============================================
+           FOOTER
+           ============================================ */
+        footer {
+            background: #1a252f;
+            color: white;
+            padding: 40px 30px;
+            text-align: center;
+        }
+
+        footer p {
+            margin-bottom: 12px;
+            opacity: 0.9;
+            line-height: 1.6;
+        }
+
+        footer a {
+            color: #3498db;
+            text-decoration: none;
+            font-weight: 600;
+        }
+
+        footer a:hover {
+            text-decoration: underline;
+            color: #5dade2;
+        }
+
+        /* ============================================
+           RESPONSIVE DESIGN
+           ============================================ */
+        @media (max-width: 768px) {
+            .hero h1 {
+                font-size: 2em;
+            }
+
+            .hero .subtitle {
+                font-size: 1.15em;
+            }
+
+            .key-insight {
+                padding: 28px 25px;
+                margin: -40px 15px 60px;
+            }
+
+            .section-header h2 {
+                font-size: 1.9em;
+            }
+
+            .comparison-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .comparison-card .big-number {
+                font-size: 2.8em;
+            }
+
+            .bar-chart {
+                flex-direction: column;
+                align-items: stretch;
+                min-height: auto;
+            }
+
+            .bar {
+                max-width: 100%;
+            }
+
+            .bar-value.federal {
+                height: 200px;
+            }
+
+            .bar-value.local {
+                height: 120px;
+            }
+
+            .data-viz {
+                padding: 30px 20px;
+            }
+
+            .problem-statement,
+            .paradox-box,
+            .scenario-card {
+                padding: 28px 25px;
+            }
+
+            .takeaway-item {
+                gap: 12px;
+                margin-bottom: 20px;
+            }
+
+            .takeaway-item .checkmark {
+                font-size: 1.5em;
+            }
+
+            .takeaway-item p {
+                font-size: 1.05em;
+            }
+
+            .action-buttons {
+                flex-direction: column;
+            }
+
+            .action-buttons a {
+                display: block;
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="hero">
+        <div class="container">
+            <h1>I Stumbled on Something While Researching KCCA</h1>
+            <p class="subtitle">The Real Threat to Custer County's Tourism Isn't Ballot 1A</p>
+            <p class="context">An analysis of the data for Westcliffe business owners</p>
+        </div>
+    </div>
+
+    <div class="container">
+        <div class="key-insight">
+            <div class="key-insight-label">Key Finding</div>
+            <h2>While opposing a $1.5M local threat...</h2>
+            <p>...many are simultaneously supporting federal policies causing <span class="stat-highlight">$2.4 million</span> in tourism damage to Custer County. That's <strong>60% more economic harm</strong> than Ballot 1A would cause.</p>
+        </div>
+    </div>
+
+    <div class="core-argument">
+        <div class="container">
+            <div class="section-header">
+                <h2>Two Economic Threats to Local Tourism</h2>
+                <p>One is significantly larger than the other</p>
+            </div>
+
+            <div class="problem-statement">
+                <h3>The Local Threat: Ballot 1A</h3>
+                <p>
+                    Vacation rental business owners in Custer County understand the economics. When costs go up and visitor volume drops:
+                </p>
+                <ul class="paradox-list">
+                    <li>Occupancy rates decline</li>
+                    <li>Nightly rates fall as properties compete on price</li>
+                    <li>Maintenance costs stay constant while revenue drops</li>
+                    <li>Summer season barely offsets winter losses</li>
+                </ul>
+                <p style="margin-top: 16px;">
+                    <strong>The concern about Ballot 1A is legitimate.</strong> A 4-percentage-point tax increase during a tourism decline will reduce bookings. The estimated impact: approximately <span class="number-highlight">$1.5 million</span> in lost economic activity county-wide.
+                </p>
+            </div>
+
+            <div class="problem-statement">
+                <h3>The Federal Threat: Trump Trade & Immigration Policies</h3>
+                <p>
+                    What the data reveals: Trump administration policies—specifically tariffs on Canada, visa fee increases, and immigration enforcement tactics—have triggered the worst international tourism collapse in decades. According to Forbes, these policies are projected to cost the US tourism industry <strong>$29 billion in 2025</strong> alone.
+                </p>
+                <p>
+                    <strong>The measurable impact on Custer County:</strong>
+                </p>
+                <ul class="paradox-list">
+                    <li>Canadian tourists down 35-55% nationwide (Canada = 28% of all US international visitors)</li>
+                    <li>European tourists down 35%</li>
+                    <li>Consumer confidence at pandemic lows</li>
+                    <li>US tourism down $29 billion nationally in 2025 vs. projected growth</li>
+                </ul>
+                <p style="margin-top: 16px;">
+                    For Custer County, this translates to approximately <span class="number-highlight">$2.4 million</span> in lost tourism revenue annually. That's <strong>60% more economic damage</strong> than Ballot 1A would cause.
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <div class="comparison-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Comparing the Two Threats</h2>
+                <p>Side-by-side economic analysis</p>
+            </div>
+
+            <div class="comparison-grid">
+                <div class="comparison-card federal">
+                    <h3>Federal Policy Impact</h3>
+                    <div class="big-number">$2.4M</div>
+                    <p class="description">
+                        Annual tourism revenue lost to Custer County from Trump administration trade and immigration policies
+                    </p>
+                    <div class="comparison-note">
+                        13-18 jobs at risk<br/>
+                        $70,000-$85,000 in lost sales tax revenue
+                    </div>
+                </div>
+
+                <div class="comparison-card local">
+                    <h3>Ballot 1A Impact</h3>
+                    <div class="big-number">$1.5M</div>
+                    <p class="description">
+                        Estimated tourism revenue lost to Custer County from tripling the lodging tax
+                    </p>
+                    <div class="comparison-note">
+                        Net tax gain to county: only $70,000<br/>
+                        (after accounting for lost sales tax)
+                    </div>
+                </div>
+
+                <div class="comparison-card gap">
+                    <h3>The Difference</h3>
+                    <div class="big-number">+60%</div>
+                    <p class="description">
+                        The federal threat is 60% larger than the local threat—yet receives far less attention from business owners.
+                    </p>
+                    <div class="comparison-note">
+                        Both policies harm tourism;<br/>one is just significantly larger
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="data-viz-section">
+        <div class="container">
+            <div class="data-viz">
+                <h3>Visual Comparison: Federal vs. Local Economic Impact</h3>
+                <div class="bar-chart">
+                    <div class="bar">
+                        <div class="bar-value federal">
+                            <div class="amount">$2.4M</div>
+                            <div class="label">Federal Impact</div>
+                        </div>
+                        <div class="bar-label">
+                            Trump Policies
+                            <div class="bar-sublabel">(Tariffs, Visa Fees, Immigration Tactics)</div>
+                        </div>
+                    </div>
+                    <div class="bar">
+                        <div class="bar-value local">
+                            <div class="amount">$1.5M</div>
+                            <div class="label">Local Threat</div>
+                        </div>
+                        <div class="bar-label">
+                            Ballot 1A
+                            <div class="bar-sublabel">(Lodging Tax Increase)</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="chart-conclusion">
+                    <p>The federal problem is causing 60% more damage to local tourism than Ballot 1A would.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="paradox-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>The Logical Inconsistency</h2>
+                <p>Why this pattern doesn't make economic sense</p>
+            </div>
+
+            <div class="paradox-box">
+                <h3>Addressing the Smaller Threat While Supporting the Larger One</h3>
+                <p>
+                    Many business owners are working hard to defeat Ballot 1A because they understand that higher local taxes will drive away visitors. <strong>This analysis is economically sound.</strong>
+                </p>
+                <p>
+                    However, the pattern reveals an inconsistency:
+                </p>
+                <ul class="paradox-list">
+                    <li>Strong opposition to a $1.5 million local economic threat</li>
+                    <li>Simultaneous support for policies causing a $2.4 million federal threat</li>
+                    <li>Both impact the same businesses, but the federal threat is 60% larger</li>
+                    <li>Local control exists over Ballot 1A; less influence over federal policy</li>
+                </ul>
+                <p style="margin-top: 16px;">
+                    <strong>This represents a misalignment of economic priorities.</strong> Resources are focused on opposing the smaller threat while supporting policies that create a significantly larger threat to the same businesses.
+                </p>
+            </div>
+
+            <div class="paradox-box">
+                <h3>What the Data Suggests</h3>
+                <p>
+                    <strong>The implicit position being taken:</strong>
+                </p>
+                <ul class="paradox-list">
+                    <li>"A $1.5M local economic threat is unacceptable..."</li>
+                    <li>"But a $2.4M federal economic threat is acceptable..."</li>
+                    <li>"Because one aligns with political preferences"</li>
+                </ul>
+                <p style="margin-top: 16px;">
+                    This isn't rational economic decision-making—it's political loyalty overriding business self-interest.
+                </p>
+                <p>
+                    If protecting local tourism businesses is the priority, a rational approach would be:
+                </p>
+                <ol>
+                    <li>Address the $2.4M federal threat (largest economic impact)</li>
+                    <li>Address the $1.5M local threat (also significant)</li>
+                    <li>Seek solutions that protect businesses on both fronts</li>
+                </ol>
+            </div>
+        </div>
+    </div>
+
+    <div class="business-owner-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Three Possible Scenarios</h2>
+                <p>Economic projections for Custer County tourism</p>
+            </div>
+
+            <div class="scenario-card worst">
+                <h3>Scenario 1: Federal policies continue + Ballot 1A PASSES (Worst Case)</h3>
+                <div class="scenario-outcome">
+                    <div class="outcome-item">
+                        <div class="label">Federal Impact</div>
+                        <div class="value negative">-$2.4M</div>
+                        <div class="label">County-wide</div>
+                    </div>
+                    <div class="outcome-item">
+                        <div class="label">Ballot 1A Impact</div>
+                        <div class="value negative">-$1.5M</div>
+                        <div class="label">County-wide</div>
+                    </div>
+                    <div class="outcome-item">
+                        <div class="label">Total County Loss</div>
+                        <div class="value negative">-$3.9M</div>
+                        <div class="label">Devastating</div>
+                    </div>
+                </div>
+                <p class="scenario-text">
+                    <strong>Business impact:</strong> 25-35% occupancy decline, 40-50% revenue drop. Tourism sector faces potential collapse. Jobs disappear, property values fall. This represents the worst-case outcome.
+                </p>
+            </div>
+
+            <div class="scenario-card current">
+                <h3>Scenario 2: Federal policies continue + Ballot 1A FAILS (Current Trajectory)</h3>
+                <div class="scenario-outcome">
+                    <div class="outcome-item">
+                        <div class="label">Federal Impact</div>
+                        <div class="value negative">-$2.4M</div>
+                        <div class="label">County-wide</div>
+                    </div>
+                    <div class="outcome-item">
+                        <div class="label">Ballot 1A Impact</div>
+                        <div class="value">$0</div>
+                        <div class="label">Avoided</div>
+                    </div>
+                    <div class="outcome-item">
+                        <div class="label">Total County Loss</div>
+                        <div class="value negative">-$2.4M</div>
+                        <div class="label">Serious Damage</div>
+                    </div>
+                </div>
+                <p class="scenario-text">
+                    <strong>Business impact:</strong> 15-20% occupancy decline, 25-30% revenue drop. Painful but survivable. Properties compete on price, becoming "affordable alternatives." Still represents significant revenue loss to local businesses.
+                </p>
+            </div>
+
+            <div class="scenario-card best">
+                <h3>Scenario 3: Federal policies CHANGE + Ballot 1A FAILS (Best Case)</h3>
+                <div class="scenario-outcome">
+                    <div class="outcome-item">
+                        <div class="label">Federal Impact</div>
+                        <div class="value positive">+$2.4M</div>
+                        <div class="label">Recovery</div>
+                    </div>
+                    <div class="outcome-item">
+                        <div class="label">Ballot 1A Impact</div>
+                        <div class="value">$0</div>
+                        <div class="label">Avoided</div>
+                    </div>
+                    <div class="outcome-item">
+                        <div class="label">Total County Gain</div>
+                        <div class="value positive">+$2.4M</div>
+                        <div class="label">Thriving</div>
+                    </div>
+                </div>
+                <p class="scenario-text">
+                    <strong>Business impact:</strong> Occupancy returns to 2023 levels or better. Canadian tourists return, European tourists return, consumer confidence recovers. Low tax rates create competitive advantage. This represents the optimal outcome for local tourism.
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <div class="call-to-action">
+        <div class="container">
+            <h2>The Takeaway</h2>
+            <div class="takeaway-points">
+                <div class="takeaway-item">
+                    <span class="checkmark">✓</span>
+                    <p>Protecting local businesses requires addressing threats based on their actual economic impact—not political alignment.</p>
+                </div>
+                <div class="takeaway-item">
+                    <span class="checkmark">✓</span>
+                    <p>The federal policies currently in place are causing measurably more damage to Custer County tourism than Ballot 1A would.</p>
+                </div>
+                <div class="takeaway-item">
+                    <span class="checkmark">✓</span>
+                    <p>A rational, business-focused approach would prioritize addressing the larger threat while also opposing the smaller one.</p>
+                </div>
+                <div class="takeaway-item">
+                    <span class="checkmark">✓</span>
+                    <p>Vote NO on Ballot 1A if that's best for local business. But also recognize that federal policies are causing 60% more economic damage to the same businesses.</p>
+                </div>
+            </div>
+            <div class="action-buttons">
+                <a href="mailto:hello@john-ellison.com" class="primary">Discuss This Analysis</a>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <div class="container">
+            <p>This analysis was compiled independently while researching the Ballot 1A campaign.</p>
+            <p>Questions or feedback? <a href="mailto:hello@john-ellison.com">hello@john-ellison.com</a></p>
+            <p style="margin-top: 25px; font-size: 0.88em; opacity: 0.7;">
+                Data sources: Colorado Tourism Office, World Travel & Tourism Council, Forbes, Economic Times, Bloomberg, Reuters (2025)
+            </p>
+        </div>
+    </footer>
+
+</body>
+</html>
